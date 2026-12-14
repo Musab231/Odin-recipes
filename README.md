@@ -1,1 +1,1 @@
-# Odin-recipes
+This project is about testing out my knowledge on HTML as of right now. It has a home page which is linked to three recipe pages where each recipe page contains a description about the dish, the ingredients needed for it and the steps to make it.
