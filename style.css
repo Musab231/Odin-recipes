@@ -1,0 +1,40 @@
+.main_heading{
+    background-color: aquamarine;
+    text-align: center;
+    font-size: 60px;
+}
+
+.main_para{
+    font-size: 25px;
+    font-family: sans-serif;
+}
+
+.recipe_lst{
+    font-size: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    color:brown;
+}
+
+.main_heading_pizza, 
+.main_heading_taco,
+.main_heading_pasta{
+    text-align: center;
+    background-color: burlywood;
+    padding : 5px;
+    border-style: solid;
+    border-color: black;
+    font-size: 50px;
+}
+
+.home{
+    font-weight: 600;
+    font-size: 25px;
+    color:brown;
+}
+
+.image{
+    display: block;
+    margin: 0 auto; /* This makes the top and bottom margin 0 and then makes the horizontal spacing equal on both sides with the space available */
+    border: 5px solid black;
+
+}
